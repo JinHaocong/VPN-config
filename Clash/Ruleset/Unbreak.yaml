@@ -54,6 +54,7 @@ payload:
   - DOMAIN-KEYWORD,wb_ad
   # 机场订阅
   - DOMAIN,api-huacloud.dev
+  - DOMAIN,flower.yt
   - DOMAIN,huaikhwang.central-world.org
   - DOMAIN,ratchada.terminal69.win
   - DOMAIN,link01.nobodys.uk
