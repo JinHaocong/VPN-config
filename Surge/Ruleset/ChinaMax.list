@@ -97785,6 +97785,7 @@ DOMAIN-KEYWORD,stripe
 DOMAIN-KEYWORD,taobao
 DOMAIN-KEYWORD,weibo
 DOMAIN-KEYWORD,hzmeipingmi
+DOMAIN-KEYWORD,beautiful2
 DOMAIN-SUFFIX,91yunebao.com
 IP-CIDR,0.0.0.0/32,no-resolve
 IP-CIDR,1.0.1.0/24,no-resolve
