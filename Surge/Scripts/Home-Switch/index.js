@@ -8,6 +8,7 @@
 
 const groupName = 'Home';
 const moduleName = 'homeLan';
+const nodePolicy = '♻️ 手动切换';
 const panelName = 'HomeSwitchPanel';
 const storeKey = 'homeSwitchLast';
 const ink = { green: '#16A34A', blue: '#3B82F6', amber: '#D97706', red: '#DC2626' };
@@ -27,7 +28,7 @@ function render(title, lines, color, icon) {
 function getPolicy(next) {
   $httpAPI('GET', '/v1/policy_groups/select', { group_name: groupName }, (response) => {
     const policy = response && response.policy;
-    next(policy === 'Tailscale' || policy === 'Subscribe' ? policy : null);
+    next(policy === 'Tailscale' || policy === nodePolicy ? policy : null);
   });
 }
 
@@ -70,11 +71,13 @@ function record(from, to, success, status, message) {
 }
 
 function labelPolicy(value) {
-  return value === 'Tailscale' ? 'Tailscale · 家庭内网' : 'Subscribe · Cloudflare';
+  if (value === 'Tailscale') return 'Tailscale · 家庭内网';
+  if (value === nodePolicy) return 'TAG · 机场节点';
+  return '未知';
 }
 
 function snapshotValid(policy, enabled) {
-  return (policy === 'Tailscale' || policy === 'Subscribe') && typeof enabled === 'boolean';
+  return (policy === 'Tailscale' || policy === nodePolicy) && typeof enabled === 'boolean';
 }
 
 readBoth((originalPolicy, originalEnabled) => {
@@ -111,7 +114,7 @@ readBoth((originalPolicy, originalEnabled) => {
         `homeLan  ${originalEnabled ? '已开启' : '已关闭'}`,
         `同步状态  ${synced ? '✓ 正常' : '⚠ 需要检查'}`,
         '────────────────',
-        `⇄ 点击刷新 → ${originalPolicy === 'Tailscale' ? 'Subscribe' : 'Tailscale'}`,
+        `⇄ 点击刷新 → ${originalPolicy === 'Tailscale' ? nodePolicy : 'Tailscale'}`,
         '将同时切换策略与模块',
       ],
       synced ? (originalPolicy === 'Tailscale' ? ink.green : ink.blue) : ink.amber,
@@ -137,7 +140,7 @@ readBoth((originalPolicy, originalEnabled) => {
     return;
   }
 
-  const nextPolicy = originalPolicy === 'Tailscale' ? 'Subscribe' : 'Tailscale';
+  const nextPolicy = originalPolicy === 'Tailscale' ? nodePolicy : 'Tailscale';
   const nextEnabled = nextPolicy === 'Tailscale';
 
   function rollback(reason) {
