@@ -9,6 +9,7 @@
 const groupName = 'Home';
 const moduleName = 'homeLan';
 const tailscalePolicy = 'Tailscale';
+const nodePolicy = '♻️ 手动切换';
 const storeKey = 'homeSwitchLast';
 const ink = {
   green: '#16A34A',
@@ -100,13 +101,13 @@ function checkHealth(url, callback) {
 }
 
 function draw(policy, enabled, probe, health) {
-  const valid = policy === 'Tailscale' || policy === 'Subscribe';
-  const synced = valid && enabled !== null && enabled === (policy === 'Tailscale');
-  const isTs = policy === 'Tailscale';
+  const valid = policy === tailscalePolicy || policy === nodePolicy;
+  const synced = valid && enabled !== null && enabled === (policy === tailscalePolicy);
+  const isTs = policy === tailscalePolicy;
   const mode = isTs
     ? 'Tailscale · 家庭内网'
-    : policy === 'Subscribe'
-      ? 'Subscribe · Cloudflare'
+    : policy === nodePolicy
+      ? 'TAG · 机场节点'
       : '未知';
   const path =
     probe.path === 'direct'
@@ -135,7 +136,7 @@ function draw(policy, enabled, probe, health) {
     lines.push(`状态      暂不可用`);
     lines.push(`原因      ${probe.error}`);
   }
-  if (!isTs) lines.push('提示      当前未使用 Tailscale 出站');
+  if (policy === nodePolicy) lines.push('提示      当前使用 TAG 机场节点');
   lines.push('注：测试 Peer 由 Surge 选择，非指定网关');
   if (health !== null) {
     lines.push('━━━━━━━━━━━━━━');
