@@ -9,7 +9,7 @@
 const groupName = 'Home';
 const moduleName = 'homeLan';
 const tailscalePolicy = 'Tailscale';
-const nodePolicy = '♻️ 手动切换';
+const nodePolicy = 'Subscribe';
 const storeKey = 'homeSwitchLast';
 const ink = {
   green: '#16A34A',
@@ -107,7 +107,7 @@ function draw(policy, enabled, probe, health) {
   const mode = isTs
     ? 'Tailscale · 家庭内网'
     : policy === nodePolicy
-      ? 'TAG · 机场节点'
+      ? 'Subscribe · 机场节点'
       : '未知';
   const path =
     probe.path === 'direct'
@@ -136,7 +136,7 @@ function draw(policy, enabled, probe, health) {
     lines.push(`状态      暂不可用`);
     lines.push(`原因      ${probe.error}`);
   }
-  if (policy === nodePolicy) lines.push('提示      当前使用 TAG 机场节点');
+  if (policy === nodePolicy) lines.push('提示      当前使用 Subscribe 机场节点');
   lines.push('注：测试 Peer 由 Surge 选择，非指定网关');
   if (health !== null) {
     lines.push('━━━━━━━━━━━━━━');

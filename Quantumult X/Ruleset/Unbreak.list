@@ -1,5 +1,5 @@
 # 规则名称: Unbreak
-# 规则统计: 61
+# 规则统计: 65
 
 HOST,ad.10010.com,Unbreak
 HOST,alt1-mtalk.google.com,Unbreak
@@ -54,7 +54,7 @@ HOST-KEYWORD,wb_ad,Unbreak
 # 机场订阅
 HOST,api-huacloud.dev,Unbreak
 HOST,flower.yt,Unbreak
-HOST,huaikhwang.central-world.org,Unbreak
+HOST-KEYWORD,huaikhwang,Unbreak
 HOST,ratchada.terminal69.win,Unbreak
 HOST,link01.nobodys.uk,Unbreak
 HOST,rama991.siamparagon.org,Unbreak
@@ -65,3 +65,7 @@ HOST-KEYWORD,tagweb,Unbreak
 HOST-KEYWORD,tagss13,Unbreak
 # nas
 HOST,nas.kerwin.cloud,Unbreak
+# AWS 中国区（避免被 Global 的 amazon 关键词误匹配）
+HOST-SUFFIX,amazonaws.cn,Unbreak
+HOST-SUFFIX,amazonaws.com.cn,Unbreak
+HOST-SUFFIX,amazoncloud.cn,Unbreak

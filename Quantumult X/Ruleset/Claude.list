@@ -1,6 +1,39 @@
 # 规则名称: Claude
-# 规则统计: 3
+# 规则统计: 32
 
-HOST,cdn.usefathom.com,Claude
+# Anthropic / Claude 自有域名
+HOST-SUFFIX,ant.dev,Claude
 HOST-SUFFIX,anthropic.com,Claude
+HOST-SUFFIX,anthropic.team,Claude
+HOST-SUFFIX,antspace.dev,Claude
+HOST-SUFFIX,chatbotclaude.com,Claude
+HOST-SUFFIX,clau.de,Claude
 HOST-SUFFIX,claude.ai,Claude
+HOST-SUFFIX,claude.app,Claude
+HOST-SUFFIX,claude.com,Claude
+HOST-SUFFIX,claude.dev,Claude
+HOST-SUFFIX,claude.new,Claude
+HOST-SUFFIX,claude.site,Claude
+HOST-SUFFIX,claudeacademy.com,Claude
+HOST-SUFFIX,claudemcpclient.com,Claude
+HOST-SUFFIX,claudemcpcontent.com,Claude
+HOST-SUFFIX,claudepages.dev,Claude
+HOST-SUFFIX,claudestudio.com,Claude
+HOST-SUFFIX,claudeusercontent.com,Claude
+HOST,servd-anthropic-website.b-cdn.net,Claude
+# 登录验证 / 支付（与其他网站共用）
+HOST-SUFFIX,hcaptcha.com,Claude
+HOST-SUFFIX,stripe.com,Claude
+HOST-SUFFIX,stripe.network,Claude
+HOST-SUFFIX,stripeassets.com,Claude
+HOST-SUFFIX,stripecdn.com,Claude
+# 遥测 / 错误上报
+HOST,cdn.usefathom.com,Claude
+HOST,http-intake.logs.us5.datadoghq.com,Claude
+HOST-SUFFIX,browser-intake-us5-datadoghq.com,Claude
+HOST,o1158394.ingest.us.sentry.io,Claude
+# Anthropic 官方 IP 段：platform.claude.com/docs/en/api/ip-addresses
+IP-CIDR,153.61.208.0/20,Claude
+IP-CIDR,153.61.224.0/22,Claude
+IP-CIDR,160.79.104.0/21,Claude
+IP6-CIDR,2607:6bc0::/48,Claude

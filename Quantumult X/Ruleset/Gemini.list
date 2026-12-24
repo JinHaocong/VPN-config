@@ -1,16 +1,71 @@
 # 规则名称: Gemini
-# 规则统计: 13
+# 规则统计: 64
 
+# Gemini / AI Studio / DeepMind
 HOST,ai.google.dev,Gemini
-HOST,alkalimakersuite-pa.clients6.google.com,Gemini
-HOST,makersuite.google.com,Gemini
-HOST-SUFFIX,apis.google.com,Gemini
+HOST-SUFFIX,ai.studio,Gemini
+HOST-SUFFIX,aistudio.google.com,Gemini
 HOST-SUFFIX,bard.google.com,Gemini
+HOST-SUFFIX,colab.dev,Gemini
+HOST-SUFFIX,colab.pa.googleapis.com,Gemini
+HOST-SUFFIX,colab.research.google.com,Gemini
+HOST-SUFFIX,colab.sandbox.google.com,Gemini
 HOST-SUFFIX,deepmind.com,Gemini
 HOST-SUFFIX,deepmind.google,Gemini
+HOST-SUFFIX,g.ai,Gemini
+HOST-SUFFIX,gemini.google,Gemini
 HOST-SUFFIX,gemini.google.com,Gemini
+HOST-SUFFIX,gemini.gstatic.com,Gemini
+HOST-SUFFIX,geminicli.com,Gemini
+HOST-SUFFIX,gemma.ai,Gemini
 HOST-SUFFIX,generativeai.google,Gemini
+HOST-SUFFIX,makersuite.google.com,Gemini
+# NotebookLM / Labs / Flow / Opal / Stitch
+HOST-SUFFIX,flow.google,Gemini
+HOST-SUFFIX,flow.google.com,Gemini
+HOST-SUFFIX,labs.google,Gemini
+HOST-SUFFIX,labs.google.com,Gemini
+HOST-SUFFIX,notebook.google,Gemini
+HOST-SUFFIX,notebook.google.com,Gemini
+HOST-SUFFIX,notebooklm.google,Gemini
+HOST-SUFFIX,notebooklm.google.com,Gemini
+HOST-SUFFIX,opal.google,Gemini
+HOST-SUFFIX,opal.google.com,Gemini
+HOST-SUFFIX,stitch.google.com,Gemini
+HOST-SUFFIX,stitch.withgoogle.com,Gemini
+# Antigravity / Jules / Code Assist
+HOST-SUFFIX,antigravity-unleash.goog,Gemini
+HOST-SUFFIX,antigravity.google,Gemini
+HOST-SUFFIX,antigravity.google.com,Gemini
+HOST-SUFFIX,antigravity.static.usercontent.goog,Gemini
+HOST-SUFFIX,codeassist.google.com,Gemini
+HOST-SUFFIX,jules.google,Gemini
+HOST-SUFFIX,jules.google.com,Gemini
+# 后端接口
+HOST,aicode.clients.google.com,Gemini
+HOST,aicode.clients6.google.com,Gemini
+HOST,alkalicore-pa.clients.google.com,Gemini
+HOST,alkalicore-pa.clients6.google.com,Gemini
+HOST,antigravity-pa.googleapis.com,Gemini
+HOST,antigravity.googleapis.com,Gemini
+HOST,appsgenaiserver-pa.clients.google.com,Gemini
+HOST,appsgenaiserver-pa.clients6.google.com,Gemini
+HOST,appsgenaiserver-pa.googleapis.com,Gemini
+HOST,cloudaicompanion.googleapis.com,Gemini
+HOST,geminiweb-pa.clients.google.com,Gemini
+HOST,geminiweb-pa.clients6.google.com,Gemini
+HOST,notebooklm-pa.googleapis.com,Gemini
+HOST,notebooklm.googleapis.com,Gemini
+HOST-SUFFIX,aicode.googleapis.com,Gemini
+HOST-SUFFIX,aida.googleapis.com,Gemini
+HOST-SUFFIX,aisandbox-pa.googleapis.com,Gemini
+HOST-SUFFIX,apis.google.com,Gemini
+HOST-SUFFIX,geller-pa.googleapis.com,Gemini
+HOST-SUFFIX,labstailwind.pa.googleapis.com,Gemini
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,Gemini
-HOST-KEYWORD,colab,Gemini
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,Gemini
+HOST-KEYWORD,alkalimakersuite-pa,Gemini
+HOST-KEYWORD,cloudcode-pa,Gemini
+HOST-KEYWORD,colab.google,Gemini
 HOST-KEYWORD,developerprofiles,Gemini
 HOST-KEYWORD,generativelanguage,Gemini

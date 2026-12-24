@@ -1,5 +1,5 @@
 # 规则名称: Global
-# 规则统计: 6793
+# 规则统计: 6810
 
 HOST,cloud.oracle.com,Global
 HOST,steambroadcast.akamaized.net,Global
@@ -50,6 +50,7 @@ HOST-SUFFIX,1eew.com,Global
 HOST-SUFFIX,1mobile.com,Global
 HOST-SUFFIX,1mobile.tw,Global
 HOST-SUFFIX,1password.com,Global
+HOST-SUFFIX,1passwordservices.com,Global
 HOST-SUFFIX,1pondo.tv,Global
 HOST-SUFFIX,2-hand.info,Global
 HOST-SUFFIX,2000fun.com,Global
@@ -207,6 +208,7 @@ HOST-SUFFIX,af.mil,Global
 HOST-SUFFIX,afantibbs.com,Global
 HOST-SUFFIX,afr.com,Global
 HOST-SUFFIX,afreecatv.com,Global
+HOST-SUFFIX,agilebits.com,Global
 HOST-SUFFIX,agnesb.fr,Global
 HOST-SUFFIX,agoogleaday.com,Global
 HOST-SUFFIX,agro.hk,Global
@@ -839,6 +841,7 @@ HOST-SUFFIX,btsynckeys.com,Global
 HOST-SUFFIX,budaedu.org,Global
 HOST-SUFFIX,buddhanet.com.tw,Global
 HOST-SUFFIX,buffered.com,Global
+HOST-SUFFIX,bugsnag.com,Global
 HOST-SUFFIX,bullguard.com,Global
 HOST-SUFFIX,bullog.org,Global
 HOST-SUFFIX,bullogger.com,Global
@@ -1128,6 +1131,7 @@ HOST-SUFFIX,citizenlab.ca,Global
 HOST-SUFFIX,citizenlab.org,Global
 HOST-SUFFIX,citizenscommission.hk,Global
 HOST-SUFFIX,citizensradio.org,Global
+HOST-SUFFIX,citrolabs.ai,Global
 HOST-SUFFIX,city365.ca,Global
 HOST-SUFFIX,city9x.com,Global
 HOST-SUFFIX,citypopulation.de,Global
@@ -1146,6 +1150,7 @@ HOST-SUFFIX,classicalguitarblog.net,Global
 HOST-SUFFIX,claude.ai,Global
 HOST-SUFFIX,clb.org.hk,Global
 HOST-SUFFIX,cldr.unicode.org,Global
+HOST-SUFFIX,cleanmymac.com,Global
 HOST-SUFFIX,cleansite.biz,Global
 HOST-SUFFIX,cleansite.info,Global
 HOST-SUFFIX,cleansite.us,Global
@@ -1382,6 +1387,7 @@ HOST-SUFFIX,dastrassi.org,Global
 HOST-SUFFIX,data-vocabulary.org,Global
 HOST-SUFFIX,data.flurry.com,Global
 HOST-SUFFIX,data.gov.tw,Global
+HOST-SUFFIX,datadoghq.com,Global
 HOST-SUFFIX,daum.net,Global
 HOST-SUFFIX,david-kilgour.com,Global
 HOST-SUFFIX,dawangidc.com,Global
@@ -1648,6 +1654,7 @@ HOST-SUFFIX,efcc.org.hk,Global
 HOST-SUFFIX,effers.com,Global
 HOST-SUFFIX,efksoft.com,Global
 HOST-SUFFIX,efukt.com,Global
+HOST-SUFFIX,ego.app,Global
 HOST-SUFFIX,eic-av.com,Global
 HOST-SUFFIX,eireinikotaerukai.com,Global
 HOST-SUFFIX,eisbb.com,Global
@@ -3379,6 +3386,7 @@ HOST-SUFFIX,larsgeorge.com,Global
 HOST-SUFFIX,lastcombat.com,Global
 HOST-SUFFIX,lastfm.es,Global
 HOST-SUFFIX,latelinenews.com,Global
+HOST-SUFFIX,launchdarkly.com,Global
 HOST-SUFFIX,lausan.hk,Global
 HOST-SUFFIX,law.com,Global
 HOST-SUFFIX,lbank.info,Global
@@ -3537,6 +3545,7 @@ HOST-SUFFIX,m.plixi.com,Global
 HOST-SUFFIX,m.slandr.net,Global
 HOST-SUFFIX,ma.hao123.com,Global
 HOST-SUFFIX,macgamestore.com,Global
+HOST-SUFFIX,macpaw.com,Global
 HOST-SUFFIX,macrovpn.com,Global
 HOST-SUFFIX,macts.com.tw,Global
 HOST-SUFFIX,mad-ar.ch,Global
@@ -3668,6 +3677,7 @@ HOST-SUFFIX,mh4u.org,Global
 HOST-SUFFIX,mhradio.org,Global
 HOST-SUFFIX,michaelanti.com,Global
 HOST-SUFFIX,michaelmarketl.com,Global
+HOST-SUFFIX,microsoftpersonalcontent.com,Global
 HOST-SUFFIX,microvpn.com,Global
 HOST-SUFFIX,middle-way.net,Global
 HOST-SUFFIX,mihk.hk,Global
@@ -4205,6 +4215,7 @@ HOST-SUFFIX,onmypc.info,Global
 HOST-SUFFIX,onmypc.net,Global
 HOST-SUFFIX,onmypc.org,Global
 HOST-SUFFIX,onmypc.us,Global
+HOST-SUFFIX,onorca.dev,Global
 HOST-SUFFIX,onthehunt.com,Global
 HOST-SUFFIX,ontrac.com,Global
 HOST-SUFFIX,oopsforum.com,Global
@@ -4229,6 +4240,7 @@ HOST-SUFFIX,opera.com,Global
 HOST-SUFFIX,opml.radiotime.com,Global
 HOST-SUFFIX,opus-gaming.com,Global
 HOST-SUFFIX,oraclecloud.com,Global
+HOST-SUFFIX,orca.dev,Global
 HOST-SUFFIX,orchidbbs.com,Global
 HOST-SUFFIX,ordns.he.net,Global
 HOST-SUFFIX,organcare.org.tw,Global
@@ -4478,6 +4490,7 @@ HOST-SUFFIX,post01.com,Global
 HOST-SUFFIX,post76.com,Global
 HOST-SUFFIX,post852.com,Global
 HOST-SUFFIX,postadult.com,Global
+HOST-SUFFIX,posthog.com,Global
 HOST-SUFFIX,postimg.org,Global
 HOST-SUFFIX,posts.careerengine.us,Global
 HOST-SUFFIX,potato.im,Global
@@ -4861,6 +4874,7 @@ HOST-SUFFIX,sellclassics.com,Global
 HOST-SUFFIX,sendsmtp.com,Global
 HOST-SUFFIX,sendspace.com,Global
 HOST-SUFFIX,sensortower.com,Global
+HOST-SUFFIX,sentry.io,Global
 HOST-SUFFIX,seraph.me,Global
 HOST-SUFFIX,servehttp.com,Global
 HOST-SUFFIX,serveuser.com,Global
@@ -4912,6 +4926,7 @@ HOST-SUFFIX,share.ovi.com,Global
 HOST-SUFFIX,share.youthwant.com.tw,Global
 HOST-SUFFIX,sharebee.com,Global
 HOST-SUFFIX,sharecool.org,Global
+HOST-SUFFIX,sharepoint.com,Global
 HOST-SUFFIX,sharpdaily.com.hk,Global
 HOST-SUFFIX,sharpdaily.hk,Global
 HOST-SUFFIX,sharpdaily.tw,Global
@@ -5166,6 +5181,7 @@ HOST-SUFFIX,static.comico.tw,Global
 HOST-SUFFIX,static.shemalez.com,Global
 HOST-SUFFIX,static01.nyt.com,Global
 HOST-SUFFIX,staticflickr.com,Global
+HOST-SUFFIX,statsigapi.net,Global
 HOST-SUFFIX,statueofdemocracy.org,Global
 HOST-SUFFIX,stboy.net,Global
 HOST-SUFFIX,stc.com.sa,Global
@@ -5561,6 +5577,7 @@ HOST-SUFFIX,time.com,Global
 HOST-SUFFIX,times.hinet.net,Global
 HOST-SUFFIX,timesnownews.com,Global
 HOST-SUFFIX,timesofindia.indiatimes.com,Global
+HOST-SUFFIX,timingapp.com,Global
 HOST-SUFFIX,timsah.com,Global
 HOST-SUFFIX,timtales.com,Global
 HOST-SUFFIX,tinc-vpn.org,Global

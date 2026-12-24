@@ -1,5 +1,5 @@
 # 规则名称: GlobalMax
-# 规则统计: 30991
+# 规则统计: 30990
 
 HOST,adobeereg.com,GlobalMax
 HOST,angle.com.tw,GlobalMax
@@ -30857,7 +30857,6 @@ HOST-KEYWORD,fbcdn,GlobalMax
 HOST-KEYWORD,gmail,GlobalMax
 HOST-KEYWORD,google,GlobalMax
 HOST-KEYWORD,instagram,GlobalMax
-HOST-KEYWORD,jav,GlobalMax
 HOST-KEYWORD,musical.ly,GlobalMax
 HOST-KEYWORD,onedrive,GlobalMax
 HOST-KEYWORD,paypal,GlobalMax

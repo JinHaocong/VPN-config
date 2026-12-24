@@ -1,5 +1,5 @@
 # 规则名称: Global
-# 规则统计: 6913
+# 规则统计: 6931
 
 payload:
   - DOMAIN,cloud.oracle.com
@@ -51,6 +51,7 @@ payload:
   - DOMAIN-SUFFIX,1mobile.com
   - DOMAIN-SUFFIX,1mobile.tw
   - DOMAIN-SUFFIX,1password.com
+  - DOMAIN-SUFFIX,1passwordservices.com
   - DOMAIN-SUFFIX,1point3acres.com
   - DOMAIN-SUFFIX,1pondo.tv
   - DOMAIN-SUFFIX,2-hand.info
@@ -213,6 +214,7 @@ payload:
   - DOMAIN-SUFFIX,afantibbs.com
   - DOMAIN-SUFFIX,afr.com
   - DOMAIN-SUFFIX,afreecatv.com
+  - DOMAIN-SUFFIX,agilebits.com
   - DOMAIN-SUFFIX,agnesb.fr
   - DOMAIN-SUFFIX,agoogleaday.com
   - DOMAIN-SUFFIX,agro.hk
@@ -857,6 +859,7 @@ payload:
   - DOMAIN-SUFFIX,budaedu.org
   - DOMAIN-SUFFIX,buddhanet.com.tw
   - DOMAIN-SUFFIX,buffered.com
+  - DOMAIN-SUFFIX,bugsnag.com
   - DOMAIN-SUFFIX,bullguard.com
   - DOMAIN-SUFFIX,bullog.org
   - DOMAIN-SUFFIX,bullogger.com
@@ -1155,6 +1158,7 @@ payload:
   - DOMAIN-SUFFIX,citizenlab.org
   - DOMAIN-SUFFIX,citizenscommission.hk
   - DOMAIN-SUFFIX,citizensradio.org
+  - DOMAIN-SUFFIX,citrolabs.ai
   - DOMAIN-SUFFIX,city365.ca
   - DOMAIN-SUFFIX,city9x.com
   - DOMAIN-SUFFIX,citypopulation.de
@@ -1173,6 +1177,7 @@ payload:
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,clb.org.hk
   - DOMAIN-SUFFIX,cldr.unicode.org
+  - DOMAIN-SUFFIX,cleanmymac.com
   - DOMAIN-SUFFIX,cleansite.biz
   - DOMAIN-SUFFIX,cleansite.info
   - DOMAIN-SUFFIX,cleansite.us
@@ -1412,6 +1417,7 @@ payload:
   - DOMAIN-SUFFIX,data-vocabulary.org
   - DOMAIN-SUFFIX,data.flurry.com
   - DOMAIN-SUFFIX,data.gov.tw
+  - DOMAIN-SUFFIX,datadoghq.com
   - DOMAIN-SUFFIX,daum.net
   - DOMAIN-SUFFIX,david-kilgour.com
   - DOMAIN-SUFFIX,dawangidc.com
@@ -1683,6 +1689,7 @@ payload:
   - DOMAIN-SUFFIX,effers.com
   - DOMAIN-SUFFIX,efksoft.com
   - DOMAIN-SUFFIX,efukt.com
+  - DOMAIN-SUFFIX,ego.app
   - DOMAIN-SUFFIX,eic-av.com
   - DOMAIN-SUFFIX,eireinikotaerukai.com
   - DOMAIN-SUFFIX,eisbb.com
@@ -3441,6 +3448,7 @@ payload:
   - DOMAIN-SUFFIX,lastcombat.com
   - DOMAIN-SUFFIX,lastfm.es
   - DOMAIN-SUFFIX,latelinenews.com
+  - DOMAIN-SUFFIX,launchdarkly.com
   - DOMAIN-SUFFIX,lausan.hk
   - DOMAIN-SUFFIX,law.com
   - DOMAIN-SUFFIX,lbank.info
@@ -3603,6 +3611,7 @@ payload:
   - DOMAIN-SUFFIX,m.slandr.net
   - DOMAIN-SUFFIX,ma.hao123.com
   - DOMAIN-SUFFIX,macgamestore.com
+  - DOMAIN-SUFFIX,macpaw.com
   - DOMAIN-SUFFIX,macrovpn.com
   - DOMAIN-SUFFIX,macts.com.tw
   - DOMAIN-SUFFIX,mad-ar.ch
@@ -3738,6 +3747,7 @@ payload:
   - DOMAIN-SUFFIX,mhradio.org
   - DOMAIN-SUFFIX,michaelanti.com
   - DOMAIN-SUFFIX,michaelmarketl.com
+  - DOMAIN-SUFFIX,microsoftpersonalcontent.com
   - DOMAIN-SUFFIX,microvpn.com
   - DOMAIN-SUFFIX,middle-way.net
   - DOMAIN-SUFFIX,mihk.hk
@@ -4280,6 +4290,7 @@ payload:
   - DOMAIN-SUFFIX,onmypc.net
   - DOMAIN-SUFFIX,onmypc.org
   - DOMAIN-SUFFIX,onmypc.us
+  - DOMAIN-SUFFIX,onorca.dev
   - DOMAIN-SUFFIX,onthehunt.com
   - DOMAIN-SUFFIX,ontrac.com
   - DOMAIN-SUFFIX,oopsforum.com
@@ -4305,6 +4316,7 @@ payload:
   - DOMAIN-SUFFIX,opml.radiotime.com
   - DOMAIN-SUFFIX,opus-gaming.com
   - DOMAIN-SUFFIX,oraclecloud.com
+  - DOMAIN-SUFFIX,orca.dev
   - DOMAIN-SUFFIX,orchidbbs.com
   - DOMAIN-SUFFIX,ordns.he.net
   - DOMAIN-SUFFIX,organcare.org.tw
@@ -4561,6 +4573,7 @@ payload:
   - DOMAIN-SUFFIX,post76.com
   - DOMAIN-SUFFIX,post852.com
   - DOMAIN-SUFFIX,postadult.com
+  - DOMAIN-SUFFIX,posthog.com
   - DOMAIN-SUFFIX,postimg.org
   - DOMAIN-SUFFIX,posts.careerengine.us
   - DOMAIN-SUFFIX,potato.im
@@ -4950,6 +4963,7 @@ payload:
   - DOMAIN-SUFFIX,sendsmtp.com
   - DOMAIN-SUFFIX,sendspace.com
   - DOMAIN-SUFFIX,sensortower.com
+  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,seraph.me
   - DOMAIN-SUFFIX,servehttp.com
   - DOMAIN-SUFFIX,serveuser.com
@@ -5001,6 +5015,7 @@ payload:
   - DOMAIN-SUFFIX,share.youthwant.com.tw
   - DOMAIN-SUFFIX,sharebee.com
   - DOMAIN-SUFFIX,sharecool.org
+  - DOMAIN-SUFFIX,sharepoint.com
   - DOMAIN-SUFFIX,sharpdaily.com.hk
   - DOMAIN-SUFFIX,sharpdaily.hk
   - DOMAIN-SUFFIX,sharpdaily.tw
@@ -5263,6 +5278,7 @@ payload:
   - DOMAIN-SUFFIX,static.shemalez.com
   - DOMAIN-SUFFIX,static01.nyt.com
   - DOMAIN-SUFFIX,staticflickr.com
+  - DOMAIN-SUFFIX,statsigapi.net
   - DOMAIN-SUFFIX,statueofdemocracy.org
   - DOMAIN-SUFFIX,stboy.net
   - DOMAIN-SUFFIX,stc.com.sa
@@ -5665,6 +5681,7 @@ payload:
   - DOMAIN-SUFFIX,times.hinet.net
   - DOMAIN-SUFFIX,timesnownews.com
   - DOMAIN-SUFFIX,timesofindia.indiatimes.com
+  - DOMAIN-SUFFIX,timingapp.com
   - DOMAIN-SUFFIX,timsah.com
   - DOMAIN-SUFFIX,timtales.com
   - DOMAIN-SUFFIX,tinc-vpn.org

@@ -1,12 +1,14 @@
 # 规则名称: Apple
-# 规则统计: 29
+# 规则统计: 32
 
 HOST,apple.comscoreresearch.com,Apple
 HOST-SUFFIX,aaplimg.com,Apple
 HOST-SUFFIX,akadns.net,Apple
+HOST-SUFFIX,apple,Apple
 HOST-SUFFIX,apple-cloudkit.com,Apple
 HOST-SUFFIX,apple-dns.net,Apple
 HOST-SUFFIX,apple-mapkit.com,Apple
+HOST-SUFFIX,apple.cn,Apple
 HOST-SUFFIX,apple.co,Apple
 HOST-SUFFIX,apple.com,Apple
 HOST-SUFFIX,apple.com.cn,Apple
@@ -15,6 +17,7 @@ HOST-SUFFIX,appstore.com,Apple
 HOST-SUFFIX,cdn-apple.com,Apple
 HOST-SUFFIX,crashlytics.com,Apple
 HOST-SUFFIX,icloud-content.com,Apple
+HOST-SUFFIX,icloud-content.com.cn,Apple
 HOST-SUFFIX,icloud.com,Apple
 HOST-SUFFIX,icloud.com.cn,Apple
 HOST-SUFFIX,itunes.com,Apple

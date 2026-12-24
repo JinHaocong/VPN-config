@@ -1,5 +1,5 @@
 # 规则名称: GlobalMax
-# 规则统计: 30991
+# 规则统计: 30990
 
 payload:
   - DOMAIN,adobeereg.com
@@ -30858,7 +30858,6 @@ payload:
   - DOMAIN-KEYWORD,gmail
   - DOMAIN-KEYWORD,google
   - DOMAIN-KEYWORD,instagram
-  - DOMAIN-KEYWORD,jav
   - DOMAIN-KEYWORD,musical.ly
   - DOMAIN-KEYWORD,onedrive
   - DOMAIN-KEYWORD,paypal

@@ -1,5 +1,5 @@
 # 规则名称: Unbreak
-# 规则统计: 61
+# 规则统计: 65
 
 payload:
   - DOMAIN,ad.10010.com
@@ -55,7 +55,7 @@ payload:
   # 机场订阅
   - DOMAIN,api-huacloud.dev
   - DOMAIN,flower.yt
-  - DOMAIN,huaikhwang.central-world.org
+  - DOMAIN-KEYWORD,huaikhwang
   - DOMAIN,ratchada.terminal69.win
   - DOMAIN,link01.nobodys.uk
   - DOMAIN,rama991.siamparagon.org
@@ -66,3 +66,7 @@ payload:
   - DOMAIN-KEYWORD,tagss13
   # nas
   - DOMAIN,nas.kerwin.cloud
+  # AWS 中国区（避免被 Global 的 amazon 关键词误匹配）
+  - DOMAIN-SUFFIX,amazonaws.cn
+  - DOMAIN-SUFFIX,amazonaws.com.cn
+  - DOMAIN-SUFFIX,amazoncloud.cn

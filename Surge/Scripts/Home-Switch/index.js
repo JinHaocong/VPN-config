@@ -8,7 +8,7 @@
 
 const groupName = 'Home';
 const moduleName = 'homeLan';
-const nodePolicy = '♻️ 手动切换';
+const nodePolicy = 'Subscribe';
 const panelName = 'HomeSwitchPanel';
 const storeKey = 'homeSwitchLast';
 const ink = { green: '#16A34A', blue: '#3B82F6', amber: '#D97706', red: '#DC2626' };
@@ -72,7 +72,7 @@ function record(from, to, success, status, message) {
 
 function labelPolicy(value) {
   if (value === 'Tailscale') return 'Tailscale · 家庭内网';
-  if (value === nodePolicy) return 'TAG · 机场节点';
+  if (value === nodePolicy) return 'Subscribe · 机场节点';
   return '未知';
 }
 

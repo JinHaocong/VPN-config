@@ -1,0 +1,17 @@
+# 规则名称: MicrosoftDirect
+# 规则统计: 12
+# 国内可直连的微软服务；不含 OneDrive、Bing 及 Azure 等与第三方共用的域名
+
+# 微软 / Office / Windows / Visual Studio
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,static.microsoft
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,windows.com
+DOMAIN-SUFFIX,windowsupdate.com

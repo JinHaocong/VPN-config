@@ -1,23 +1,46 @@
 # 规则名称: OpenAI
-# 规则统计: 20
+# 规则统计: 38
 
-HOST-KEYWORD,gitkraken,OpenAI
-HOST-SUFFIX,api.statsig.com,OpenAI
-HOST-SUFFIX,auth0.com,OpenAI
-HOST-SUFFIX,challenges.cloudflare.com,OpenAI
+# OpenAI / ChatGPT / Codex / Sora 自有域名
+HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.com,OpenAI
-HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
-HOST-SUFFIX,client-api.arkoselabs.com,OpenAI
-HOST-SUFFIX,events.statsigapi.net,OpenAI
-HOST-SUFFIX,featuregates.org,OpenAI
-HOST-SUFFIX,identrust.com,OpenAI
-HOST-SUFFIX,intercom.io,OpenAI
-HOST-SUFFIX,intercomcdn.com,OpenAI
+HOST-SUFFIX,chatgpt.site,OpenAI
+HOST-SUFFIX,crixet.com,OpenAI
 HOST-SUFFIX,oaistatic.com,OpenAI
+HOST-SUFFIX,oaistatsig.com,OpenAI
 HOST-SUFFIX,oaiusercontent.com,OpenAI
 HOST-SUFFIX,openai.com,OpenAI
 HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI
-HOST-SUFFIX,sentry.io,OpenAI
-HOST-SUFFIX,stripe.com,OpenAI
-HOST-SUFFIX,turn.livekit.cloud,OpenAI
+HOST-SUFFIX,searchgpt.com,OpenAI
+HOST-SUFFIX,sora.com,OpenAI
+HOST-KEYWORD,chatgpt-async-webps-prod,OpenAI
 HOST-KEYWORD,openai,OpenAI
+# 语音 / 实时通话
+HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
+HOST-SUFFIX,host.livekit.cloud,OpenAI
+HOST-SUFFIX,turn.livekit.cloud,OpenAI
+# 登录验证 / 客服 / 邮件
+HOST,cdn.workos.com,OpenAI
+HOST,forwarder.workos.com,OpenAI
+HOST,frontend-apps-multi-region.workos.com,OpenAI
+HOST,humb.apple.com,OpenAI
+HOST,images.workoscdn.com,OpenAI
+HOST,setup.workos.com,OpenAI
+HOST,workos.imgix.net,OpenAI
+HOST-SUFFIX,auth0.com,OpenAI
+HOST-SUFFIX,client-api.arkoselabs.com,OpenAI
+HOST-SUFFIX,ct.sendgrid.net,OpenAI
+HOST-SUFFIX,identrust.com,OpenAI
+HOST-SUFFIX,intercom.io,OpenAI
+HOST-SUFFIX,intercomcdn.com,OpenAI
+# 遥测 / 功能开关
+HOST,o207216.ingest.sentry.io,OpenAI
+HOST,o207216.ingest.us.sentry.io,OpenAI
+HOST,o33249.ingest.sentry.io,OpenAI
+HOST,o33249.ingest.us.sentry.io,OpenAI
+HOST-SUFFIX,api.statsig.com,OpenAI
+HOST-SUFFIX,browser-intake-datadoghq.com,OpenAI
+HOST-SUFFIX,events.statsigapi.net,OpenAI
+HOST-SUFFIX,featuregates.org,OpenAI
+# 其他
+HOST-SUFFIX,challenges.cloudflare.com,OpenAI
