@@ -1,5 +1,5 @@
 # 规则名称: AI
-# 规则统计: 39
+# 规则统计: 46
 # OpenAI / Claude / Gemini 以外的 AI 服务，需放在 Global、Microsoft 规则之前
 
 # Cursor
@@ -8,12 +8,16 @@ DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
-# Grok / xAI
+DOMAIN,agent-stores.s3.amazonaws.com
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
+# Grok / xAI（spacexsi.com 是 Grok 和 Cursor 共用的登录页）
 DOMAIN-SUFFIX,grok.bot
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,x.ai
 # Perplexity
 DOMAIN-SUFFIX,perplexity.ai
@@ -31,11 +35,12 @@ DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
-DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN-KEYWORD,production-copilot-host
 # JetBrains AI
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,jetbrains.ai
+DOMAIN-SUFFIX,jetbrains.cloud
 # OpenRouter / Poe / Mistral / Midjourney
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
@@ -44,8 +49,10 @@ DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
 # Meta AI / Muse
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,muse.ai
 # Kiro / Windsurf / Groq
+DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,windsurf.com
