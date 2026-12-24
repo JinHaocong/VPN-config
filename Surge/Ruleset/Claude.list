@@ -1,5 +1,5 @@
 # 规则名称: Claude
-# 规则统计: 32
+# 规则统计: 28
 
 # Anthropic / Claude 自有域名
 DOMAIN-SUFFIX,ant.dev
@@ -21,12 +21,8 @@ DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN,servd-anthropic-website.b-cdn.net
-# 登录验证 / 支付（与其他网站共用）
+# 登录验证（与其他网站共用）
 DOMAIN-SUFFIX,hcaptcha.com
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,stripe.network
-DOMAIN-SUFFIX,stripeassets.com
-DOMAIN-SUFFIX,stripecdn.com
 # 遥测 / 错误上报
 DOMAIN,cdn.usefathom.com
 DOMAIN,http-intake.logs.us5.datadoghq.com

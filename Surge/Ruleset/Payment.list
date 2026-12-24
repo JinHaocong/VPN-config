@@ -1,0 +1,131 @@
+# 规则名称: Payment
+# 规则统计: 111
+# 海外支付，需放在 AI 规则之后，Google、Global 规则之前
+# 不含：Google Pay / Apple Pay（跟随各自分组）、支付宝 / 微信 / 银联（国内直连）、N26 / Krak / Bitget / Bybit（有单独清单，不适合美国出口）
+
+# Stripe（多数 AI 订阅都用它付款）
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripeassets.com
+DOMAIN-SUFFIX,stripecdn.com
+
+# AI 服务自己的付款域名（由 Stripe 托管）；OpenAI、Anthropic、Midjourney 会先命中各自的 AI 规则
+DOMAIN,billing.anthropic.com
+DOMAIN,billing.gamma.app
+DOMAIN,billing.midjourney.com
+DOMAIN,checkout.runwayml.com
+DOMAIN,pay.character.ai
+DOMAIN,pay.openai.com
+DOMAIN,pay.pika.art
+DOMAIN,pay.suno.com
+
+# 钱包与转账
+DOMAIN-SUFFIX,amazonpay.com
+DOMAIN-SUFFIX,cash.app
+DOMAIN-SUFFIX,moneygram.com
+DOMAIN-SUFFIX,neteller.com
+DOMAIN-SUFFIX,pay.amazon.com
+DOMAIN-SUFFIX,payments-amazon.com
+DOMAIN-SUFFIX,payments.amazon.com
+DOMAIN-SUFFIX,payoneer.com
+DOMAIN-SUFFIX,paypal-communication.com
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paysafe.com
+DOMAIN-SUFFIX,paysafecard.com
+DOMAIN-SUFFIX,privacy.com
+DOMAIN-SUFFIX,remitly.com
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,skrill.com
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,venmo.com
+DOMAIN-SUFFIX,westernunion.com
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,worldremit.com
+DOMAIN-SUFFIX,xoom.com
+DOMAIN-SUFFIX,zellepay.com
+
+# 收款与支付网关
+DOMAIN-SUFFIX,adyen.com
+DOMAIN-SUFFIX,adyenpayments.com
+DOMAIN-SUFFIX,authorize.net
+DOMAIN-SUFFIX,bluesnap.com
+DOMAIN-SUFFIX,braintree-api.com
+DOMAIN-SUFFIX,braintreegateway.com
+DOMAIN-SUFFIX,braintreepayments.com
+DOMAIN-SUFFIX,checkout.com
+DOMAIN-SUFFIX,checkout.shopify.com
+DOMAIN-SUFFIX,cybersource.com
+DOMAIN-SUFFIX,dlocal.com
+DOMAIN-SUFFIX,ebanx.com
+DOMAIN-SUFFIX,gocardless.com
+DOMAIN-SUFFIX,link.com
+DOMAIN-SUFFIX,mollie.com
+DOMAIN-SUFFIX,nuvei.com
+DOMAIN-SUFFIX,pay.shopify.com
+DOMAIN-SUFFIX,payu.com
+DOMAIN-SUFFIX,plaid.com
+DOMAIN-SUFFIX,primer.io
+DOMAIN-SUFFIX,rapyd.net
+DOMAIN-SUFFIX,razorpay.com
+DOMAIN-SUFFIX,safecharge.com
+DOMAIN-SUFFIX,shop.app
+DOMAIN-SUFFIX,shopifycs.com
+DOMAIN-SUFFIX,spreedly.com
+DOMAIN-SUFFIX,square.com
+DOMAIN-SUFFIX,squarecdn.com
+DOMAIN-SUFFIX,squareup.com
+DOMAIN-SUFFIX,squareupsandbox.com
+DOMAIN-SUFFIX,worldpay.com
+
+# 软件与订阅付款
+DOMAIN-SUFFIX,2checkout.com
+DOMAIN-SUFFIX,avangate.com
+DOMAIN-SUFFIX,chargebee.com
+DOMAIN-SUFFIX,chargebeestatic.com
+DOMAIN-SUFFIX,cleverbridge.com
+DOMAIN-SUFFIX,creem.io
+DOMAIN-SUFFIX,dodopayments.com
+DOMAIN-SUFFIX,fastspring.com
+DOMAIN-SUFFIX,gumroad.com
+DOMAIN-SUFFIX,lemonsqueezy.com
+DOMAIN-SUFFIX,onfastspring.com
+DOMAIN-SUFFIX,paddle.com
+DOMAIN-SUFFIX,paddle.net
+DOMAIN-SUFFIX,polar.sh
+DOMAIN-SUFFIX,recurly.com
+DOMAIN-SUFFIX,xsolla.com
+
+# 先买后付
+DOMAIN-SUFFIX,affirm.com
+DOMAIN-SUFFIX,afterpay.com
+DOMAIN-SUFFIX,clearpay.co.uk
+DOMAIN-SUFFIX,klarna.com
+DOMAIN-SUFFIX,klarna.net
+DOMAIN-SUFFIX,klarnacdn.net
+DOMAIN-SUFFIX,klarnaevt.com
+DOMAIN-SUFFIX,klarnaservices.com
+DOMAIN-SUFFIX,sezzle.com
+DOMAIN-SUFFIX,zip.co
+
+# 卡组织与刷卡验证
+DOMAIN-SUFFIX,3dsecure.io
+DOMAIN-SUFFIX,aexp-static.com
+DOMAIN-SUFFIX,aexp.com
+DOMAIN-SUFFIX,americanexpress.com
+DOMAIN-SUFFIX,arcot.com
+DOMAIN-SUFFIX,cardinalcommerce.com
+DOMAIN-SUFFIX,dinersclub.com
+DOMAIN-SUFFIX,discover.com
+DOMAIN-SUFFIX,mastercard.com
+DOMAIN-SUFFIX,mastercard.us
+DOMAIN-SUFFIX,rsa3dsauth.com
+DOMAIN-SUFFIX,visa.com
+DOMAIN-SUFFIX,visaonline.com
+
+# 加密货币付款
+DOMAIN-SUFFIX,bitpay.com
+DOMAIN-SUFFIX,cbpay.com
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,moonpay.com
