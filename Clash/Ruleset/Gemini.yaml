@@ -1,9 +1,11 @@
 # 规则名称: Gemini
-# 规则统计: 64
+# 规则统计: 69
 
 payload:
   # Gemini / AI Studio / DeepMind
   - DOMAIN,ai.google.dev
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,ai.google
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,bard.google.com
@@ -52,20 +54,23 @@ payload:
   - DOMAIN,appsgenaiserver-pa.clients.google.com
   - DOMAIN,appsgenaiserver-pa.clients6.google.com
   - DOMAIN,appsgenaiserver-pa.googleapis.com
+  - DOMAIN,businessaicode.googleapis.com
   - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,content-push.googleapis.com
   - DOMAIN,geminiweb-pa.clients.google.com
   - DOMAIN,geminiweb-pa.clients6.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
+  - DOMAIN,push.clients6.google.com
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
-  - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-  - DOMAIN-KEYWORD,alkalimakersuite-pa
+  - DOMAIN-SUFFIX,scf.usercontent.goog
+  - DOMAIN-KEYWORD,alkalimakersuite
   - DOMAIN-KEYWORD,cloudcode-pa
   - DOMAIN-KEYWORD,colab.google
   - DOMAIN-KEYWORD,developerprofiles

@@ -1,8 +1,10 @@
 # 规则名称: Gemini
-# 规则统计: 64
+# 规则统计: 69
 
 # Gemini / AI Studio / DeepMind
 HOST,ai.google.dev,Gemini
+HOST-SUFFIX,ai.dev,Gemini
+HOST-SUFFIX,ai.google,Gemini
 HOST-SUFFIX,ai.studio,Gemini
 HOST-SUFFIX,aistudio.google.com,Gemini
 HOST-SUFFIX,bard.google.com,Gemini
@@ -51,20 +53,23 @@ HOST,antigravity.googleapis.com,Gemini
 HOST,appsgenaiserver-pa.clients.google.com,Gemini
 HOST,appsgenaiserver-pa.clients6.google.com,Gemini
 HOST,appsgenaiserver-pa.googleapis.com,Gemini
+HOST,businessaicode.googleapis.com,Gemini
 HOST,cloudaicompanion.googleapis.com,Gemini
+HOST,content-push.googleapis.com,Gemini
 HOST,geminiweb-pa.clients.google.com,Gemini
 HOST,geminiweb-pa.clients6.google.com,Gemini
 HOST,notebooklm-pa.googleapis.com,Gemini
 HOST,notebooklm.googleapis.com,Gemini
+HOST,push.clients6.google.com,Gemini
 HOST-SUFFIX,aicode.googleapis.com,Gemini
 HOST-SUFFIX,aida.googleapis.com,Gemini
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Gemini
-HOST-SUFFIX,apis.google.com,Gemini
 HOST-SUFFIX,geller-pa.googleapis.com,Gemini
 HOST-SUFFIX,labstailwind.pa.googleapis.com,Gemini
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,Gemini
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,Gemini
-HOST-KEYWORD,alkalimakersuite-pa,Gemini
+HOST-SUFFIX,scf.usercontent.goog,Gemini
+HOST-KEYWORD,alkalimakersuite,Gemini
 HOST-KEYWORD,cloudcode-pa,Gemini
 HOST-KEYWORD,colab.google,Gemini
 HOST-KEYWORD,developerprofiles,Gemini
