@@ -1,5 +1,5 @@
 # 规则名称: OpenAI
-# 规则统计: 39
+# 规则统计: 45
 
 payload:
   # OpenAI / ChatGPT / Codex / Sora 自有域名
@@ -35,14 +35,20 @@ payload:
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
   # 遥测 / 功能开关
+  - DOMAIN,mi.dnlsrv.com
   - DOMAIN,o207216.ingest.sentry.io
   - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
   - DOMAIN,o33249.ingest.us.sentry.io
   - DOMAIN-SUFFIX,api.statsig.com
+  - DOMAIN-SUFFIX,api.statsigcdn.com
+  - DOMAIN-SUFFIX,assetsconfigcdn.org
+  - DOMAIN-SUFFIX,beyondwickedmapping.org
   - DOMAIN-SUFFIX,browser-intake-datadoghq.com
-  - DOMAIN-SUFFIX,events.statsigapi.net
+  - DOMAIN-SUFFIX,featureassets.org
   - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,prodregistryv2.org
+  - DOMAIN-SUFFIX,statsigapi.net
   # 其他
   - DOMAIN-SUFFIX,challenges.cloudflare.com
   - DOMAIN-SUFFIX,api.jetbrains.ai

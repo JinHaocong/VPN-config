@@ -1,5 +1,5 @@
 # 规则名称: Claude
-# 规则统计: 32
+# 规则统计: 33
 
 # Anthropic / Claude 自有域名
 HOST-SUFFIX,ant.dev,Claude
@@ -27,13 +27,14 @@ HOST-SUFFIX,stripe.com,Claude
 HOST-SUFFIX,stripe.network,Claude
 HOST-SUFFIX,stripeassets.com,Claude
 HOST-SUFFIX,stripecdn.com,Claude
+HOST-SUFFIX,withpersona.com,Claude
 # 遥测 / 错误上报
 HOST,cdn.usefathom.com,Claude
 HOST,http-intake.logs.us5.datadoghq.com,Claude
 HOST-SUFFIX,browser-intake-us5-datadoghq.com,Claude
 HOST,o1158394.ingest.us.sentry.io,Claude
-# Anthropic 官方 IP 段：platform.claude.com/docs/en/api/ip-addresses
+# Anthropic 官方 IP 段：platform.claude.com/docs/en/api/ip-addresses；IPv6 用 ARIN 登记的整段
 IP-CIDR,153.61.208.0/20,Claude
 IP-CIDR,153.61.224.0/22,Claude
 IP-CIDR,160.79.104.0/21,Claude
-IP6-CIDR,2607:6bc0::/48,Claude
+IP6-CIDR,2607:6bc0::/32,Claude

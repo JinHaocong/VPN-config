@@ -1,5 +1,5 @@
 # 规则名称: OpenAI
-# 规则统计: 38
+# 规则统计: 44
 
 # OpenAI / ChatGPT / Codex / Sora 自有域名
 HOST-SUFFIX,chat.com,OpenAI
@@ -34,13 +34,19 @@ HOST-SUFFIX,identrust.com,OpenAI
 HOST-SUFFIX,intercom.io,OpenAI
 HOST-SUFFIX,intercomcdn.com,OpenAI
 # 遥测 / 功能开关
+HOST,mi.dnlsrv.com,OpenAI
 HOST,o207216.ingest.sentry.io,OpenAI
 HOST,o207216.ingest.us.sentry.io,OpenAI
 HOST,o33249.ingest.sentry.io,OpenAI
 HOST,o33249.ingest.us.sentry.io,OpenAI
 HOST-SUFFIX,api.statsig.com,OpenAI
+HOST-SUFFIX,api.statsigcdn.com,OpenAI
+HOST-SUFFIX,assetsconfigcdn.org,OpenAI
+HOST-SUFFIX,beyondwickedmapping.org,OpenAI
 HOST-SUFFIX,browser-intake-datadoghq.com,OpenAI
-HOST-SUFFIX,events.statsigapi.net,OpenAI
+HOST-SUFFIX,featureassets.org,OpenAI
 HOST-SUFFIX,featuregates.org,OpenAI
+HOST-SUFFIX,prodregistryv2.org,OpenAI
+HOST-SUFFIX,statsigapi.net,OpenAI
 # 其他
 HOST-SUFFIX,challenges.cloudflare.com,OpenAI
