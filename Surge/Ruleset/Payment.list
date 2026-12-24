@@ -1,6 +1,6 @@
 # 规则名称: Payment
 # 规则统计: 111
-# 海外支付，需放在 AI 规则之后，Google、Global 规则之前
+# 海外支付，需放在 AI、Google、Global 规则之前
 # 不含：Google Pay / Apple Pay（跟随各自分组）、支付宝 / 微信 / 银联（国内直连）、N26 / Krak / Bitget / Bybit（有单独清单，不适合美国出口）
 
 # Stripe（多数 AI 订阅都用它付款）
@@ -9,7 +9,7 @@ DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,stripeassets.com
 DOMAIN-SUFFIX,stripecdn.com
 
-# AI 服务自己的付款域名（由 Stripe 托管）；OpenAI、Anthropic、Midjourney 会先命中各自的 AI 规则
+# AI 服务自己的付款域名（由 Stripe 托管）
 DOMAIN,billing.anthropic.com
 DOMAIN,billing.gamma.app
 DOMAIN,billing.midjourney.com
