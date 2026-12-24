@@ -2532,7 +2532,7 @@ HOST-SUFFIX,googlemashups.com,Global
 HOST-SUFFIX,googlepagecreator.com,Global
 HOST-SUFFIX,googleplay.com,Global
 HOST-SUFFIX,googleplus.com,Global
-HOST-SUFFIX,googlescholar.comUSA,Global
+HOST-SUFFIX,googlescholar.com,Global
 HOST-SUFFIX,googlesile.com,Global
 HOST-SUFFIX,googlesource.com,Global
 HOST-SUFFIX,googleusercontent.com,Global
@@ -6734,7 +6734,7 @@ IP-CIDR,103.2.30.0/23,Global
 IP-CIDR,103.246.56.0/22,Global
 IP-CIDR,103.27.148.0/22,Global
 IP-CIDR,103.4.96.0/22,Global
-IP-CIDR,108.168.174.0/16,Global
+IP-CIDR,108.168.0.0/16,Global
 IP-CIDR,109.239.140.0/24,Global
 IP-CIDR,110.76.140.0/22,Global
 IP-CIDR,113.61.104.0/22,Global
@@ -6761,7 +6761,7 @@ IP-CIDR,173.192.222.160/27,Global
 IP-CIDR,173.192.231.32/27,Global
 IP-CIDR,173.194.0.0/16,Global
 IP-CIDR,173.252.64.0/18,Global
-IP-CIDR,174.37.243.0/16,Global
+IP-CIDR,174.37.0.0/16,Global
 IP-CIDR,179.60.192.0/22,Global
 IP-CIDR,18.184.0.0/15,Global
 IP-CIDR,18.194.0.0/15,Global
@@ -6802,11 +6802,11 @@ IP-CIDR,54.242.0.0/15,Global
 IP-CIDR,54.93.0.0/16,Global
 IP-CIDR,66.220.144.0/20,Global
 IP-CIDR,69.171.224.0/19,Global
-IP-CIDR,69.171.235.0/16,Global
+IP-CIDR,69.171.0.0/16,Global
 IP-CIDR,69.63.176.0/20,Global
 IP-CIDR,74.119.76.0/22,Global
 IP-CIDR,74.125.0.0/16,Global
-IP-CIDR,75.126.150.0/16,Global
+IP-CIDR,75.126.0.0/16,Global
 IP-CIDR,91.108.0.0/16,Global
 IP6-CIDR,2001:67c:4e8::/48,Global
 IP6-CIDR,2001:b28:f23d::/48,Global
