@@ -1,5 +1,5 @@
 # 规则名称: Unbreak
-# 规则统计: 65
+# 规则统计: 67
 
 HOST,ad.10010.com,Unbreak
 HOST,alt1-mtalk.google.com,Unbreak
@@ -69,3 +69,6 @@ HOST,nas.kerwin.cloud,Unbreak
 HOST-SUFFIX,amazonaws.cn,Unbreak
 HOST-SUFFIX,amazonaws.com.cn,Unbreak
 HOST-SUFFIX,amazoncloud.cn,Unbreak
+# Setapp（software.macpaw.com 在国内 DNS 被屏蔽，不能直连，所以不写整个 macpaw.com）
+HOST-SUFFIX,setapp.com,Unbreak
+HOST,release.macpaw.com,Unbreak

@@ -1,5 +1,5 @@
 # 规则名称: Unbreak
-# 规则统计: 65
+# 规则统计: 67
 
 payload:
   - DOMAIN,ad.10010.com
@@ -70,3 +70,6 @@ payload:
   - DOMAIN-SUFFIX,amazonaws.cn
   - DOMAIN-SUFFIX,amazonaws.com.cn
   - DOMAIN-SUFFIX,amazoncloud.cn
+  # Setapp（software.macpaw.com 在国内 DNS 被屏蔽，不能直连，所以不写整个 macpaw.com）
+  - DOMAIN-SUFFIX,setapp.com
+  - DOMAIN,release.macpaw.com
