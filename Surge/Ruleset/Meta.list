@@ -1,0 +1,78 @@
+# 规则名称: Meta
+# 规则统计: 67
+# Meta 旗下全部服务：Meta AI / Muse、Facebook、Messenger、Instagram、Threads、WhatsApp、Quest。需放在 Global 规则之前
+
+# Meta AI / Muse
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai
+# Meta 账号、开发者、企业服务
+DOMAIN-SUFFIX,accountkit.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,careersatfb.com
+DOMAIN-SUFFIX,expresswifi.com
+DOMAIN-SUFFIX,freebasics.com
+DOMAIN-SUFFIX,freebasics.net
+DOMAIN-SUFFIX,groups.com
+DOMAIN-SUFFIX,internet.org
+DOMAIN-SUFFIX,mapillary.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metacareers.com
+DOMAIN-SUFFIX,metastatus.com
+DOMAIN-SUFFIX,redkix.com
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-SUFFIX,workplaceusecases.com
+# Facebook / Messenger
+DOMAIN-SUFFIX,atdmt2.com
+DOMAIN-SUFFIX,atlasdmt.com
+DOMAIN-SUFFIX,atlasonepoint.com
+DOMAIN-SUFFIX,fb.careers
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fbaddins.com
+DOMAIN-SUFFIX,fbe2e.com
+DOMAIN-SUFFIX,fbinc.com
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,fbthirdpartypixel.com
+DOMAIN-SUFFIX,fbthirdpartypixel.org
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbwat.ch
+DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,gameroom.com
+DOMAIN-SUFFIX,liverail.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,tfbnw.net
+# Instagram / Threads / WhatsApp
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igsonar.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,wa.me
+# Quest / Oculus
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculusblog.com
+DOMAIN-SUFFIX,oculusbrand.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusconnect.com
+DOMAIN-SUFFIX,oculusforbusiness.com
+DOMAIN-SUFFIX,oculusrift.com
+DOMAIN-SUFFIX,oculusvr.com
+# 名称里带这些词的域名，含图片和视频的 CDN
+DOMAIN-KEYWORD,facebook
+DOMAIN-KEYWORD,fbcdn
+DOMAIN-KEYWORD,instagram
+DOMAIN-KEYWORD,whatsapp
+# App 直接用 IP 连接时，按 Meta 的网络编号（ASN）匹配，由 Surge 自带的库更新
+IP-ASN,32934,no-resolve
+IP-ASN,54115,no-resolve
+IP-ASN,63293,no-resolve

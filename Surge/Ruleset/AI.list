@@ -1,6 +1,6 @@
 # 规则名称: AI
-# 规则统计: 46
-# OpenAI / Claude / Gemini 以外的 AI 服务，需放在 Global、Microsoft 规则之前
+# 规则统计: 43
+# OpenAI / Claude / Gemini / Meta 以外的 AI 服务，需放在 Global、Microsoft 规则之前
 
 # Cursor
 DOMAIN-SUFFIX,cursor-cdn.com
@@ -47,10 +47,6 @@ DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
-# Meta AI / Muse
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,muse.ai
 # Kiro / Windsurf / Groq
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,groq.com
